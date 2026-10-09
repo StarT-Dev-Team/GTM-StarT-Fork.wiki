@@ -4,7 +4,7 @@ Welcome to the **Developer Wiki** for **GregTech CEu: Modern (StarT Fork)**. Thi
 
 ---
 
-## 🗺️ Wiki Architecture & Topic Directory
+## Wiki Architecture & Topic Directory
 
 This wiki is organized into dedicated architectural guides, subsystem references, and practical developer cookbooks. Every document includes architectural diagrams, API contracts, clickable code references, and step-by-step guides on how to add or modify features.
 
@@ -28,7 +28,7 @@ flowchart TD
     Pipes --> Covers
 ```
 
-### 📚 Core Subsystem Guides
+### Core Subsystem Guides
 
 | Section | Article | Focus & Key APIs |
 |---|---|---|
@@ -47,7 +47,7 @@ flowchart TD
 
 ---
 
-## 🚀 Quick Reference: Key Conventions
+## Quick Reference: Key Conventions
 
 ### 1. Voltage Tiers ([`GTValues`](https://github.com/StarT-Dev-Team/GTM-StarT-Fork/blob/develop/src/main/java/com/gregtechceu/gtceu/api/GTValues.java))
 ```
