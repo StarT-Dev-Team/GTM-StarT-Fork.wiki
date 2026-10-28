@@ -65,4 +65,4 @@ Volt:   8    32    128   512  2048  8192  32768 131072 524288 2097152 8388608 3.
 ### 3. Repository Technical Guidelines
 - **Java Toolchain:** Java 17, Forge 1.20.1.
 - **Code Formatting:** Spotless formatting is strictly enforced (`./gradlew spotlessApply`).
-- **AI Contributions:** Follow [AGENTS.md](https://github.com/StarT-Dev-Team/GTM-StarT-Fork/blob/develop/AGENTS.md) for headers, PR disclosures, commit trailers, and `cat-facts.txt`.
+- **AI Contributions:** Follow [AGENTS.md](https://github.com/StarT-Dev-Team/GTM-StarT-Fork/blob/develop/AGENTS.md). AI usage is not prohibited, but scrutinized. Use it only for assistance. No vibecoding is allowed in this reporsitory.
