@@ -2,6 +2,8 @@
 
 Welcome to the **Developer Wiki** for **GregTech CEu: Modern (StarT Fork)**. This documentation hub serves as the definitive technical reference for developers creating addons, contributing to the core mod, or extending game systems via KubeJS.
 
+**Warning:** This wiki was made by crawling the codebase with AI agents. Take the things written here with a grain of salt, but things are fact checked. Some part will be rewritten by humans. 
+
 ---
 
 ## Wiki Architecture & Topic Directory
